@@ -222,7 +222,7 @@ export default function Footer({ logoSrc = "src/assets" }) {
                 href="mailto:hautepuub@gmail.com"
                 className="flex items-center gap-3 text-gray-400 text-sm hover:text-red-500 transition-colors py-1 break-all"
               >
-                contact@pbcreative.ma
+                hautepuub@gmail.com
               </a>
 
               <div className="text-gray-400 text-sm py-1">
