@@ -8,7 +8,7 @@ const SOCIAL_LINKS = {
   instagram : "https://instagram.com/hautepub",
   facebook  : "https://www.facebook.com/101158672387631/",
   threads   : "https://threads.net/@hautepub",
-  email     : "mailto:contact@votreimprimerie.ma",
+  email     : "hautepuub@gmail.com",
 };
 
 function InstagramIcon({ className = "w-4 h-4" }) {
@@ -145,8 +145,8 @@ export default function HeroSection() {
 
   return (
     <>
-      {/* ✅ Espacement augmenté : pt-4 (16px ≈ 6mm) pour que le menu ne cache rien */}
-      <section className="relative flex items-center overflow-hidden bg-white pt-4 pb-8 sm:pt-6 sm:pb-10 lg:py-0 lg:min-h-[92vh]">
+      {/* ✅ Espacement pour la navbar : pt-14 (56px) mobile / pt-16 (64px) desktop */}
+      <section className="relative flex items-center overflow-hidden bg-white pt-14 pb-8 sm:pt-16 sm:pb-10 lg:py-0 lg:min-h-[92vh]">
 
         {/* Fond dégradé très doux blanc → gris clair */}
         <div className="absolute inset-0 bg-gradient-to-br from-white via-gray-50 to-red-50/30" />

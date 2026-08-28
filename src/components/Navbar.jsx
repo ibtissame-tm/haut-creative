@@ -217,7 +217,6 @@ export default function Navbar() {
     return () => window.removeEventListener("resize", onResize);
   }, []);
 
-  // Empêche le scroll du body quand le menu mobile est ouvert
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
     return () => { document.body.style.overflow = ""; };
@@ -226,14 +225,15 @@ export default function Navbar() {
   return (
     <>
       <nav className="fixed top-0 inset-x-0 z-40 bg-white border-b border-gray-100 shadow-sm">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 sm:gap-6">
+        {/* ✅ Hauteur de navbar augmentée */}
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-20 sm:h-24 lg:h-20 flex items-center justify-between gap-3 sm:gap-6">
 
-          {/* Logo — bien plus grand que la barre (h-16), déborde légèrement en haut/bas, c'est voulu */}
+          {/* ✅ Logo plus grand - adaptatif */}
           <a href="/" className="shrink-0 hover:opacity-90 transition-opacity">
             <img
               src={logo}
               alt="Haute Creative"
-              className="h-40 sm:h-44 w-auto object-contain"
+              className="h-30 sm:h-24 md:h-28 lg:h-32 xl:h-44 w-auto object-contain"
             />
           </a>
 
@@ -253,11 +253,11 @@ export default function Navbar() {
           </div>
 
           {/* Droite : langue + CTA + hamburger */}
-          <div className="flex items-center gap-1.5 sm:gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <LanguageSwitcher />
             <WhatsAppButton className="hidden sm:inline-flex" />
             <button onClick={() => setMobileOpen((p) => !p)}
-              className="lg:hidden w-11 h-11 flex items-center justify-center rounded-lg text-gray-700 hover:bg-gray-100 transition-colors" aria-label="Menu">
+              className="lg:hidden w-11 h-11 flex items-center justify-center rounded-lg text-gray-700 hover:bg-gray-100 transition-colors shrink-0" aria-label="Menu">
               {mobileOpen
                 ? <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
                 : <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -266,7 +266,7 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Mobile Menu — hauteur plafonnée + scroll interne pour ne jamais couper les derniers items */}
+        {/* Mobile Menu */}
         {mobileOpen && (
           <div className="lg:hidden border-t border-gray-100 bg-white px-4 pb-5 pt-3 space-y-1 max-h-[calc(100vh-4rem)] overflow-y-auto overscroll-contain">
             <a href="/" onClick={() => setMobileOpen(false)}

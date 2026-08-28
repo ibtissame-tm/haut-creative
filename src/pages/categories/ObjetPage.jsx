@@ -272,242 +272,250 @@ export default function ObjetsPublicitairesPage() {
     <>
       <FloatingWhatsApp />
 
-      <div className="relative h-[340px] sm:h-[400px] lg:h-[450px] overflow-hidden">
-        <img
-          src="/images/objets/hero.jpg"
-          alt="Objets publicitaires personnalisés"
-          className="absolute inset-0 w-full h-full object-cover"
-          onError={e => {
-            e.target.parentNode.style.background = "linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%)";
-            e.target.style.display = "none";
-          }}
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent" />
-        
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
-          <div className="max-w-2xl">
-            <div className="flex items-center gap-2.5 sm:gap-3 mb-3 sm:mb-4">
-              <span className="w-10 sm:w-12 h-0.5 bg-red-500"></span>
-              <span className="text-red-400 text-xs font-bold uppercase tracking-[0.3em]">{t("pages.objets.hero.badge")}</span>
-            </div>
-            
-            <h1 className="text-2xl sm:text-3xl lg:text-5xl font-black text-white leading-tight mb-2.5 sm:mb-3">
-              {t("pages.objets.hero.title")}<br/>
-              <span className="text-red-500">{t("pages.objets.hero.highlight")}</span>
-            </h1>
-            
-            <p className="text-gray-300 text-sm lg:text-base max-w-lg mb-5 sm:mb-6 leading-relaxed">
-              {t("pages.objets.hero.description")}
-            </p>
-            
-            <div className="flex flex-wrap gap-2.5 sm:gap-3">
-              <a href={waGeneral} target="_blank" rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold px-4 py-2.5 sm:px-5 rounded-xl transition-all duration-300 hover:shadow-lg hover:scale-105 text-sm">
-                <WaIcon /> {t("common.devis")}
-              </a>
-              <button
-                onClick={() => alert(t("common.reserveUnavailable"))}
-                className="flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white font-bold px-4 py-2.5 sm:px-5 rounded-xl transition-all duration-300 text-sm">
-                <ShoppingBag size={16}/> {t("common.reserve")}
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="bg-white border-b border-gray-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-gray-100">
-            {[
-              { icon: Sparkles, value: t("pages.objets.stats.minOrder"), label: t("pages.objets.stats.minOrderLabel") },
-              { icon: Clock, value: t("pages.objets.stats.delivery"), label: t("pages.objets.stats.deliveryLabel") },
-              { icon: Gift, value: t("pages.objets.stats.ideal"), label: t("pages.objets.stats.idealLabel") },
-            ].map((s, i) => (
-              <div key={i} className="py-4 sm:py-5 px-2 sm:px-6 text-center flex items-center justify-center gap-2.5 sm:gap-3">
-                <s.icon className="w-5 h-5 text-red-500 shrink-0" />
-                <div>
-                  <p className="text-sm font-black text-gray-900">{s.value}</p>
-                  <p className="text-xs text-gray-400">{s.label}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      <div className="bg-white border-b border-gray-200 sticky top-16 z-30">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex overflow-x-auto gap-1 py-2.5 sm:py-3" style={{ scrollbarWidth: "none" }}>
-            {TABS.map(tab => (
-              <button
-                key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
-                className={`shrink-0 px-4 py-2 sm:px-5 sm:py-2.5 text-sm font-bold rounded-xl transition-all duration-300 whitespace-nowrap ${
-                  activeTab === tab.id
-                    ? "bg-red-600 text-white shadow-lg shadow-red-200"
-                    : "text-gray-600 hover:bg-gray-100 hover:text-gray-900"
-                }`}
-              >
-                {tab.label}
-                <span className={`ml-1.5 text-xs ${
-                  activeTab === tab.id ? "text-red-200" : "text-gray-400"
-                }`}>
-                  ({tab.count})
-                </span>
-              </button>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      <div className="bg-gray-50/50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-12">
-          <div className="flex items-center justify-between mb-6 sm:mb-8">
-            <p className="text-sm text-gray-400">
-              <span className="font-bold text-gray-900">{filtered.length}</span> produit{filtered.length > 1 ? "s" : ""}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5 lg:gap-6">
-            {filtered.map(product => (
-              <ProductCard
-                key={product.id}
-                product={product}
-                onOrder={name => setModalProduct(name)}
-              />
-            ))}
-          </div>
-
-          <div className="mt-12 sm:mt-16 lg:mt-20">
-            <div className="relative bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl overflow-hidden p-5 sm:p-6 lg:p-8 mb-5 sm:mb-6">
-              <div className="absolute top-0 right-0 w-48 h-48 bg-red-600/10 rounded-full blur-3xl" />
-              <div className="absolute bottom-0 left-0 w-32 h-32 bg-red-500/5 rounded-full blur-2xl" />
-              
-              <div className="relative flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-                <div className="flex items-start gap-3 sm:gap-4">
-                  <div className="w-10 h-10 bg-red-600/20 rounded-xl flex items-center justify-center shrink-0">
-                    <Upload className="w-5 h-5 text-red-500" />
-                  </div>
-                  <div>
-                    <h3 className="text-base font-bold text-white mb-0.5">
-                      {t("pages.objets.services.designTitle")}
-                    </h3>
-                    <p className="text-gray-400 text-xs">
-                      {t("pages.objets.services.designDesc")}
-                    </p>
-                  </div>
-                </div>
-                <div className="flex gap-2 shrink-0">
-                  <a href={waGeneral} target="_blank" rel="noopener noreferrer"
-                    className="flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold px-4 py-2 rounded-xl transition-all duration-300 hover:shadow-lg text-xs">
-                    <WaIcon /> WhatsApp
-                  </a>
-                  <button
-                    onClick={() => alert(t("common.reserveUnavailable"))}
-                    className="flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-4 py-2 rounded-xl transition-all duration-300 text-xs border border-white/20">
-                    <ShoppingBag size={14}/> {t("common.reserve")}
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-4 sm:gap-6">
-              <div className="bg-white rounded-2xl p-5 sm:p-6 border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300">
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center shrink-0">
-                    <Users className="w-5 h-5 text-blue-600" />
-                  </div>
-                  <div className="flex-1">
-                    <h3 className="text-sm font-bold text-gray-900 mb-0.5">
-                      {t("pages.objets.services.entrepriseTitle")}
-                    </h3>
-                    <p className="text-xs text-gray-500 mb-3">
-                      {t("pages.objets.services.entrepriseDesc")}
-                    </p>
-                    <div className="flex gap-3">
-                      <a href={waGeneral} target="_blank" rel="noopener noreferrer"
-                        className="text-xs font-bold text-gray-900 hover:text-red-600 transition-colors flex items-center gap-1">
-                        WhatsApp <ArrowRight size={12} />
-                      </a>
-                      <button
-                        onClick={() => alert(t("common.reserveUnavailable"))}
-                        className="text-xs font-bold text-gray-400 hover:text-gray-900 transition-colors flex items-center gap-1">
-                        {t("common.reserve")}
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-white rounded-2xl p-5 sm:p-6 border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300">
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 bg-green-50 rounded-xl flex items-center justify-center shrink-0">
-                    <Truck className="w-5 h-5 text-green-600" />
-                  </div>
-                  <div className="flex-1">
-                    <h3 className="text-sm font-bold text-gray-900 mb-0.5">
-                      {t("pages.objets.services.deliveryTitle")}
-                    </h3>
-                    <p className="text-xs text-gray-500 mb-2">
-                      {t("pages.objets.services.deliveryDesc")}
-                    </p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {["Casablanca", "Rabat", "Marrakech", "Tanger", "Fès", "Agadir"].map((city, i) => (
-                        <span key={i} className="text-[10px] text-gray-500 bg-gray-50 px-2 py-0.5 rounded-full flex items-center gap-1">
-                          <MapPin size={9} className="text-red-500" /> {city}
-                        </span>
-                      ))}
-                      <span className="text-[10px] text-gray-400 bg-gray-50 px-2 py-0.5 rounded-full">
-                        + toutes les villes
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="mt-6 sm:mt-8 bg-white rounded-2xl border border-gray-100 shadow-sm p-5 sm:p-6 lg:p-8">
-              <div className="flex items-center gap-3 mb-5 sm:mb-6 flex-wrap">
-                <span className="w-8 h-0.5 bg-red-500"></span>
-                <span className="text-xs font-bold text-red-600 uppercase tracking-wider">Processus</span>
-                <span className="text-xs font-bold text-gray-300">✦</span>
-                <span className="text-base font-bold text-gray-900">{t("pages.objets.services.processTitle")}</span>
+      {/* ✅ Espace pour la navbar - hauteur de la navbar */}
+      <div className="pt-14 sm:pt-16">
+        {/* Hero */}
+        <div className="relative h-[340px] sm:h-[400px] lg:h-[450px] overflow-hidden">
+          <img
+            src="/images/objets/hero.jpg"
+            alt="Objets publicitaires personnalisés"
+            className="absolute inset-0 w-full h-full object-cover"
+            onError={e => {
+              e.target.parentNode.style.background = "linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%)";
+              e.target.style.display = "none";
+            }}
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent" />
+          
+          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+            <div className="max-w-2xl">
+              <div className="flex items-center gap-2.5 sm:gap-3 mb-3 sm:mb-4">
+                <span className="w-10 sm:w-12 h-0.5 bg-red-500"></span>
+                <span className="text-red-400 text-xs font-bold uppercase tracking-[0.3em]">{t("pages.objets.hero.badge")}</span>
               </div>
               
-              <div className="grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-                {[
-                  { icon: Package, title: t("pages.objets.services.steps.1"), desc: t("pages.objets.services.steps.1Desc") },
-                  { icon: Send, title: t("pages.objets.services.steps.2"), desc: t("pages.objets.services.steps.2Desc") },
-                  { icon: Sparkles, title: t("pages.objets.services.steps.3"), desc: t("pages.objets.services.steps.3Desc") },
-                  { icon: Truck, title: t("pages.objets.services.steps.4"), desc: t("pages.objets.services.steps.4Desc") },
-                ].map((s, i) => (
-                  <div key={i} className="group flex items-start gap-3">
-                    <div className="w-8 h-8 bg-red-50 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-red-100 transition-colors">
-                      <s.icon className="w-4 h-4 text-red-600" />
-                    </div>
-                    <div>
-                      <p className="text-sm font-bold text-gray-900 mb-0.5">{s.title}</p>
-                      <p className="text-xs text-gray-500">{s.desc}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
+              <h1 className="text-2xl sm:text-3xl lg:text-5xl font-black text-white leading-tight mb-2.5 sm:mb-3">
+                {t("pages.objets.hero.title")}<br/>
+                <span className="text-red-500">{t("pages.objets.hero.highlight")}</span>
+              </h1>
               
-              <div className="mt-5 sm:mt-6 pt-5 sm:pt-6 border-t border-gray-100 flex flex-wrap gap-2.5 sm:gap-3">
+              <p className="text-gray-300 text-sm lg:text-base max-w-lg mb-5 sm:mb-6 leading-relaxed">
+                {t("pages.objets.hero.description")}
+              </p>
+              
+              <div className="flex flex-wrap gap-2.5 sm:gap-3">
                 <a href={waGeneral} target="_blank" rel="noopener noreferrer"
-                  className="flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold px-4 py-2.5 sm:px-5 rounded-xl transition-all duration-300 hover:shadow-lg text-sm">
-                  <WaIcon /> {t("common.orderNow")}
+                  className="flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold px-4 py-2.5 sm:px-5 rounded-xl transition-all duration-300 hover:shadow-lg hover:scale-105 text-sm">
+                  <WaIcon /> {t("common.devis")}
                 </a>
                 <button
                   onClick={() => alert(t("common.reserveUnavailable"))}
-                  className="flex items-center gap-2 border-2 border-gray-200 hover:border-red-300 text-gray-700 hover:text-red-600 font-bold px-4 py-2.5 sm:px-5 rounded-xl transition-all duration-300 text-sm">
-                  <ShoppingBag size={15}/> {t("common.reserve")}
+                  className="flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white font-bold px-4 py-2.5 sm:px-5 rounded-xl transition-all duration-300 text-sm">
+                  <ShoppingBag size={16}/> {t("common.reserve")}
                 </button>
               </div>
             </div>
           </div>
         </div>
-      </div>
+
+        {/* Stats */}
+        <div className="bg-white border-b border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-gray-100">
+              {[
+                { icon: Sparkles, value: t("pages.objets.stats.minOrder"), label: t("pages.objets.stats.minOrderLabel") },
+                { icon: Clock, value: t("pages.objets.stats.delivery"), label: t("pages.objets.stats.deliveryLabel") },
+                { icon: Gift, value: t("pages.objets.stats.ideal"), label: t("pages.objets.stats.idealLabel") },
+              ].map((s, i) => (
+                <div key={i} className="py-4 sm:py-5 px-2 sm:px-6 text-center flex items-center justify-center gap-2.5 sm:gap-3">
+                  <s.icon className="w-5 h-5 text-red-500 shrink-0" />
+                  <div>
+                    <p className="text-sm font-black text-gray-900">{s.value}</p>
+                    <p className="text-xs text-gray-400">{s.label}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Tabs - sticky avec espace pour la navbar */}
+        <div className="bg-white border-b border-gray-200 sticky top-14 sm:top-16 z-30">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex overflow-x-auto gap-1 py-2.5 sm:py-3" style={{ scrollbarWidth: "none" }}>
+              {TABS.map(tab => (
+                <button
+                  key={tab.id}
+                  onClick={() => setActiveTab(tab.id)}
+                  className={`shrink-0 px-4 py-2 sm:px-5 sm:py-2.5 text-sm font-bold rounded-xl transition-all duration-300 whitespace-nowrap ${
+                    activeTab === tab.id
+                      ? "bg-red-600 text-white shadow-lg shadow-red-200"
+                      : "text-gray-600 hover:bg-gray-100 hover:text-gray-900"
+                  }`}
+                >
+                  {tab.label}
+                  <span className={`ml-1.5 text-xs ${
+                    activeTab === tab.id ? "text-red-200" : "text-gray-400"
+                  }`}>
+                    ({tab.count})
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Catalogue */}
+        <div className="bg-gray-50/50">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-12">
+            <div className="flex items-center justify-between mb-6 sm:mb-8">
+              <p className="text-sm text-gray-400">
+                <span className="font-bold text-gray-900">{filtered.length}</span> produit{filtered.length > 1 ? "s" : ""}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5 lg:gap-6">
+              {filtered.map(product => (
+                <ProductCard
+                  key={product.id}
+                  product={product}
+                  onOrder={name => setModalProduct(name)}
+                />
+              ))}
+            </div>
+
+            {/* Section services */}
+            <div className="mt-12 sm:mt-16 lg:mt-20">
+              <div className="relative bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl overflow-hidden p-5 sm:p-6 lg:p-8 mb-5 sm:mb-6">
+                <div className="absolute top-0 right-0 w-48 h-48 bg-red-600/10 rounded-full blur-3xl" />
+                <div className="absolute bottom-0 left-0 w-32 h-32 bg-red-500/5 rounded-full blur-2xl" />
+                
+                <div className="relative flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div className="flex items-start gap-3 sm:gap-4">
+                    <div className="w-10 h-10 bg-red-600/20 rounded-xl flex items-center justify-center shrink-0">
+                      <Upload className="w-5 h-5 text-red-500" />
+                    </div>
+                    <div>
+                      <h3 className="text-base font-bold text-white mb-0.5">
+                        {t("pages.objets.services.designTitle")}
+                      </h3>
+                      <p className="text-gray-400 text-xs">
+                        {t("pages.objets.services.designDesc")}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex gap-2 shrink-0">
+                    <a href={waGeneral} target="_blank" rel="noopener noreferrer"
+                      className="flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold px-4 py-2 rounded-xl transition-all duration-300 hover:shadow-lg text-xs">
+                      <WaIcon /> WhatsApp
+                    </a>
+                    <button
+                      onClick={() => alert(t("common.reserveUnavailable"))}
+                      className="flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-4 py-2 rounded-xl transition-all duration-300 text-xs border border-white/20">
+                      <ShoppingBag size={14}/> {t("common.reserve")}
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid md:grid-cols-2 gap-4 sm:gap-6">
+                <div className="bg-white rounded-2xl p-5 sm:p-6 border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300">
+                  <div className="flex items-start gap-3">
+                    <div className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center shrink-0">
+                      <Users className="w-5 h-5 text-blue-600" />
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-sm font-bold text-gray-900 mb-0.5">
+                        {t("pages.objets.services.entrepriseTitle")}
+                      </h3>
+                      <p className="text-xs text-gray-500 mb-3">
+                        {t("pages.objets.services.entrepriseDesc")}
+                      </p>
+                      <div className="flex gap-3">
+                        <a href={waGeneral} target="_blank" rel="noopener noreferrer"
+                          className="text-xs font-bold text-gray-900 hover:text-red-600 transition-colors flex items-center gap-1">
+                          WhatsApp <ArrowRight size={12} />
+                        </a>
+                        <button
+                          onClick={() => alert(t("common.reserveUnavailable"))}
+                          className="text-xs font-bold text-gray-400 hover:text-gray-900 transition-colors flex items-center gap-1">
+                          {t("common.reserve")}
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="bg-white rounded-2xl p-5 sm:p-6 border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300">
+                  <div className="flex items-start gap-3">
+                    <div className="w-10 h-10 bg-green-50 rounded-xl flex items-center justify-center shrink-0">
+                      <Truck className="w-5 h-5 text-green-600" />
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-sm font-bold text-gray-900 mb-0.5">
+                        {t("pages.objets.services.deliveryTitle")}
+                      </h3>
+                      <p className="text-xs text-gray-500 mb-2">
+                        {t("pages.objets.services.deliveryDesc")}
+                      </p>
+                      <div className="flex flex-wrap gap-1.5">
+                        {["Casablanca", "Rabat", "Marrakech", "Tanger", "Fès", "Agadir"].map((city, i) => (
+                          <span key={i} className="text-[10px] text-gray-500 bg-gray-50 px-2 py-0.5 rounded-full flex items-center gap-1">
+                            <MapPin size={9} className="text-red-500" /> {city}
+                          </span>
+                        ))}
+                        <span className="text-[10px] text-gray-400 bg-gray-50 px-2 py-0.5 rounded-full">
+                          + toutes les villes
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-6 sm:mt-8 bg-white rounded-2xl border border-gray-100 shadow-sm p-5 sm:p-6 lg:p-8">
+                <div className="flex items-center gap-3 mb-5 sm:mb-6 flex-wrap">
+                  <span className="w-8 h-0.5 bg-red-500"></span>
+                  <span className="text-xs font-bold text-red-600 uppercase tracking-wider">Processus</span>
+                  <span className="text-xs font-bold text-gray-300">✦</span>
+                  <span className="text-base font-bold text-gray-900">{t("pages.objets.services.processTitle")}</span>
+                </div>
+                
+                <div className="grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                  {[
+                    { icon: Package, title: t("pages.objets.services.steps.1"), desc: t("pages.objets.services.steps.1Desc") },
+                    { icon: Send, title: t("pages.objets.services.steps.2"), desc: t("pages.objets.services.steps.2Desc") },
+                    { icon: Sparkles, title: t("pages.objets.services.steps.3"), desc: t("pages.objets.services.steps.3Desc") },
+                    { icon: Truck, title: t("pages.objets.services.steps.4"), desc: t("pages.objets.services.steps.4Desc") },
+                  ].map((s, i) => (
+                    <div key={i} className="group flex items-start gap-3">
+                      <div className="w-8 h-8 bg-red-50 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-red-100 transition-colors">
+                        <s.icon className="w-4 h-4 text-red-600" />
+                      </div>
+                      <div>
+                        <p className="text-sm font-bold text-gray-900 mb-0.5">{s.title}</p>
+                        <p className="text-xs text-gray-500">{s.desc}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+                
+                <div className="mt-5 sm:mt-6 pt-5 sm:pt-6 border-t border-gray-100 flex flex-wrap gap-2.5 sm:gap-3">
+                  <a href={waGeneral} target="_blank" rel="noopener noreferrer"
+                    className="flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold px-4 py-2.5 sm:px-5 rounded-xl transition-all duration-300 hover:shadow-lg text-sm">
+                    <WaIcon /> {t("common.orderNow")}
+                  </a>
+                  <button
+                    onClick={() => alert(t("common.reserveUnavailable"))}
+                    className="flex items-center gap-2 border-2 border-gray-200 hover:border-red-300 text-gray-700 hover:text-red-600 font-bold px-4 py-2.5 sm:px-5 rounded-xl transition-all duration-300 text-sm">
+                    <ShoppingBag size={15}/> {t("common.reserve")}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> {/* ✅ Fermeture du wrapper */}
 
       {modalProduct && (
         <Modal productName={modalProduct} onClose={() => setModalProduct(null)} />
