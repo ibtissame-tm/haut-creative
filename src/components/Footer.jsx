@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import logo from "../assets/2.png";
 
 export default function Footer({ logoSrc = "src/assets" }) {
   const { t } = useTranslation();
@@ -81,7 +82,7 @@ export default function Footer({ logoSrc = "src/assets" }) {
               // ✅ Logo avec fond semi-transparent pour le rendre visible sur fond noir
               <div className="mb-4 p-3 bg-white/5 rounded-xl border border-white/10 inline-block backdrop-blur-sm">
                 <img
-                  src="/src/assets/2.png"
+                  src={logo}
                   alt="PB Haute Creative"
                   className="h-11 sm:h-14 w-auto object-contain"
                 />

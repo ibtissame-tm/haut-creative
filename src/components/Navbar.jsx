@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import logo from "../assets/2.png";
 
 const WHATSAPP_NUMBER  = "+212603294070";
 const WHATSAPP_MESSAGE = "Bonjour, je souhaite passer une commande.";
@@ -230,7 +231,7 @@ export default function Navbar() {
           {/* Logo — bien plus grand que la barre (h-16), déborde légèrement en haut/bas, c'est voulu */}
           <a href="/" className="shrink-0 hover:opacity-90 transition-opacity">
             <img
-              src="/src/assets/2.png"
+              src={logo}
               alt="Haute Creative"
               className="h-40 sm:h-44 w-auto object-contain"
             />
