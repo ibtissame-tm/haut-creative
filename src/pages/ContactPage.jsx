@@ -4,7 +4,7 @@ import { Phone, Mail, MapPin, Clock, ArrowRight } from "lucide-react";
 const WHATSAPP     = "+212603294070";
 const PHONE         = "+212603294070";
 const PHONE_DISPLAY = "+212603294070";
-const EMAIL         = "hautepuub@gmail.com";
+const EMAIL         = "mailto:hautepuub@gmail.com";
 const ADDRESS       = "Tanger, Maroc";
 
 // 🔗 Remplace ces liens par les vrais profils
