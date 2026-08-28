@@ -1,0 +1,611 @@
+{
+  "navbar": {
+    "home": "Home",
+    "services": "Services",
+    "allServices": "All Services",
+    "contact": "Contact",
+    "order": "Order"
+  },
+  "categories": {
+    "paper": "Paper & Marketing Supplies",
+    "textile": "Custom Textile",
+    "personalizedObjects": "Custom Objects",
+    "stickersLabels": "Stickers & Labels",
+    "signage": "Signage & Advertising",
+    "packaging": "Packaging & Custom Bags"
+  },
+  "common": {
+    "viewMore": "View More",
+    "order": "Order",
+    "reserve": "Reserve",
+    "comingSoon": "Coming Soon",
+    "reserveUnavailable": "This reservation option is not available yet. Please order directly on WhatsApp.",
+    "devis": "Free Quote",
+    "orderNow": "Order Now",
+    "bookNow": "Book Now",
+    "contactWhatsApp": "Contact us on WhatsApp",
+    "color": "Color",
+    "size": "Size"
+  },
+  "hero": {
+    "badge": "Professional Printing — Morocco",
+    "title": {
+      "part1": "Bring your",
+      "highlight": "ideas",
+      "part2": "to life with",
+      "part3": "perfect printing."
+    },
+    "description": {
+      "part1": "Flyers, business cards, brochures, packaging, and large format — made with precision and delivered fast.",
+      "part2": "Your image deserves the best."
+    },
+    "buttons": {
+      "orderNow": "Order Now",
+      "bookOrder": "Book an Order"
+    },
+    "modal": {
+      "title": "Book an Order",
+      "subtitle": "We'll contact you within 24h",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Youssef",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Alami",
+      "phone": "Phone",
+      "phonePlaceholder": " +212603294070",
+      "email": "Email",
+      "emailPlaceholder": "you@email.com",
+      "service": "Desired Service",
+      "servicePlaceholder": "Choose a service…",
+      "services": {
+        "offset": "Offset Printing",
+        "digital": "Digital Printing",
+        "largeFormat": "Large Format",
+        "businessCards": "Business Cards",
+        "brochures": "Brochures & Flyers",
+        "packaging": "Packaging",
+        "signage": "Signage"
+      },
+      "details": "Details",
+      "detailsPlaceholder": "Quantity, format, desired deadline…",
+      "submit": "Submit My Order",
+      "success": "Order submitted!"
+    }
+  },
+  "servicesSection": {
+    "badge": "Our Services",
+    "title": "Custom",
+    "titleHighlight": "Services",
+    "description": "From stationery to packaging, including textile and signage — we meet all your printing needs with quality and responsiveness."
+  },
+  "whyChooseUs": {
+    "badge": "Why Choose Us",
+    "title": {
+      "part1": "Quality that makes",
+      "part2": "the difference"
+    },
+    "description": "We put our expertise at the service of your projects to guarantee a professional result.",
+    "features": {
+      "fastDelivery": {
+        "title": "Fast Delivery",
+        "description": "We respect your deadlines with fast production and efficient delivery."
+      },
+      "printQuality": {
+        "title": "Print Quality",
+        "description": "Accurate colors, meticulous finishes, and professional rendering."
+      },
+      "competitivePrices": {
+        "title": "Competitive Prices",
+        "description": "Prices adapted to all budgets without compromising on quality."
+      },
+      "personalizedSupport": {
+        "title": "Personalized Support",
+        "description": "We advise you at every step to guarantee an optimal result."
+      }
+    }
+  },
+  "howToOrder": {
+    "badge": "How to Order?",
+    "title": {
+      "part1": "Two simple ways",
+      "part2": "to order"
+    },
+    "description": "Choose the method that suits you best.",
+    "method1": {
+      "badge": "Method 01",
+      "title": "Order on WhatsApp",
+      "description": "Send us your request, files, and project details directly.",
+      "features": [
+        "Fast response",
+        "File upload",
+        "Direct chat"
+      ],
+      "button": "Order Now"
+    },
+    "method2": {
+      "badge": "Method 02",
+      "title": "Book an Order",
+      "description": "Fill out the form and our team will contact you to confirm your project.",
+      "features": [
+        "Describe your project",
+        "Leave your contact info",
+        "Wait for our call"
+      ],
+      "button": "Book Now"
+    }
+  },
+  "testimonials": {
+    "badge": "Client Reviews",
+    "title": {
+      "part1": "They trust",
+      "part2": "us"
+    },
+    "description": "Discover what our clients think about our printing and customization services.",
+    "reviews": {
+      "review1": "Fast service and very good quality printing. The flyers exceeded my expectations.",
+      "review2": "The business cards are beautiful. Professional and attentive team.",
+      "review3": "Excellent value for money. On-time delivery and perfect result."
+    }
+  },
+  "footer": {
+    "tagline": "Printing & Customization",
+    "description": "Specialist in professional printing in Morocco. Flyers, business cards, large format, packaging, custom textiles, mugs, and promotional items — delivered with quality and speed.",
+    "whatsappButton": "Order on WhatsApp",
+    "navigation": "Navigation",
+    "links": {
+      "home": "Home",
+      "services": "Services",
+      "contact": "Contact"
+    },
+    "services": "Services",
+    "contact": "Contact",
+    "address": "Tangier, Morocco",
+    "hours": "Mon - Sat : 9am - 7pm",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved.",
+    "legal": "Legal Notice",
+    "privacy": "Privacy"
+  },
+  "pages": {
+    "stickers": {
+      "waMessage": "Hello,\nI would like to customize stickers and labels.\nPlease contact me.",
+      "hero": {
+        "badge": "Stickers & Labels",
+        "title": "Stickers that",
+        "highlight": "identify your products.",
+        "description": "Custom stickers, product labels, cosmetics, food — print your information and brand with precision."
+      },
+      "stats": {
+        "minOrder": "From 1 piece",
+        "minOrderLabel": "No minimum required",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Delivery time",
+        "custom": "Custom",
+        "customLabel": "Custom design"
+      },
+      "tabs": {
+        "all": "View All",
+        "stickers": "Stickers",
+        "etiquettes": "Labels",
+        "tags": "Tags"
+      },
+      "products": {
+        "stickersPersonnalises": {
+          "name": "Custom Stickers",
+          "desc": "Custom vinyl stickers with your logo, text or design."
+        },
+        "etiquettesProduits": {
+          "name": "Product Labels",
+          "desc": "Paper product labels for your packaging."
+        },
+        "clothingTag": {
+          "name": "Clothing Tag",
+          "desc": "Fabric labels for clothing and textile accessories."
+        },
+        "etiquettesTissees": {
+          "name": "Woven Labels",
+          "desc": "High-quality woven labels for your creations."
+        }
+      },
+      "services": {
+        "designTitle": "Have your design?",
+        "designDesc": "Send it, we print your stickers and labels.",
+        "entrepriseTitle": "Business projects",
+        "entrepriseDesc": "Product labels, stickers in large quantities.",
+        "deliveryTitle": "Delivery in Morocco",
+        "deliveryDesc": "All cities in Morocco.",
+        "processTitle": "How to order",
+        "steps": {
+          "1": "Choose",
+          "1Desc": "Select your support.",
+          "2": "Contact",
+          "2Desc": "Via WhatsApp or form.",
+          "3": "Customize",
+          "3Desc": "Share your design.",
+          "4": "Receive",
+          "4Desc": "Fast delivery."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Sticker/label type, quantity, design..."
+      }
+    },
+    "objets": {
+      "waMessage": "Hello,\nI would like to customize promotional items.\nPlease contact me.",
+      "hero": {
+        "badge": "Promotional Items",
+        "title": "Objects that",
+        "highlight": "speak about you.",
+        "description": "Mugs, mousepads, bottles — personalize your items with your logo, design or message. Perfect for gifts or promotion."
+      },
+      "stats": {
+        "minOrder": "From 1 piece",
+        "minOrderLabel": "No minimum required",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Delivery time",
+        "ideal": "Ideal gift",
+        "idealLabel": "For your clients"
+      },
+      "tabs": {
+        "all": "View All",
+        "mugs": "Mugs",
+        "tapis": "Mousepads",
+        "bouteilles": "Bottles"
+      },
+      "products": {
+        "mugClassique": {
+          "name": "Classic Mug",
+          "desc": "Ceramic mug customized with your logo or design."
+        },
+        "mugMagique": {
+          "name": "Magic Mug",
+          "desc": "Mug that changes color with heat. Guaranteed effect!"
+        },
+        "tapisSouris": {
+          "name": "Mousepad",
+          "desc": "Custom mousepad for your desk."
+        },
+        "bouteilleEau": {
+          "name": "Water Bottle",
+          "desc": "Custom insulated bottle for your travels."
+        }
+      },
+      "services": {
+        "designTitle": "Have your design?",
+        "designDesc": "Send it, we print on your promotional items.",
+        "entrepriseTitle": "Business projects",
+        "entrepriseDesc": "Goodies, business gifts in large quantities.",
+        "deliveryTitle": "Delivery in Morocco",
+        "deliveryDesc": "All cities in Morocco.",
+        "processTitle": "How to order",
+        "steps": {
+          "1": "Choose",
+          "1Desc": "Select your item.",
+          "2": "Contact",
+          "2Desc": "Via WhatsApp or form.",
+          "3": "Customize",
+          "3Desc": "Share your design.",
+          "4": "Receive",
+          "4Desc": "Fast delivery."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Item type, quantity, design..."
+      }
+    },
+    "packaging": {
+      "waMessage": "Hello,\nI would like to customize packaging.\nPlease contact me.",
+      "hero": {
+        "badge": "Packaging",
+        "title": "Packaging that",
+        "highlight": "enhances your products.",
+        "description": "Pouches, paper bags, plastic bags, cardboard, boxes — personalize your packaging for a strong and sustainable brand identity."
+      },
+      "stats": {
+        "minOrder": "From 1 piece",
+        "minOrderLabel": "No minimum required",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Delivery time",
+        "custom": "Custom",
+        "customLabel": "Custom design"
+      },
+      "tabs": {
+        "all": "View All",
+        "sachets": "Pouches",
+        "sacs": "Bags",
+        "carton": "Cardboard",
+        "boites": "Boxes",
+        "alimentaire": "Food"
+      },
+      "products": {
+        "sachetsPersonnalises": {
+          "name": "Custom Pouches",
+          "desc": "Custom kraft pouches with your logo or design."
+        },
+        "sacsPapier": {
+          "name": "Custom Paper Bags",
+          "desc": "Premium paper bags for elegant presentation."
+        },
+        "sacsPlastiques": {
+          "name": "Custom Plastic Bags",
+          "desc": "Durable custom plastic bags."
+        },
+        "sacsFemme": {
+          "name": "Custom Women's Bags",
+          "desc": "Trendy custom bags for your clients."
+        },
+        "cartonEmballeur": {
+          "name": "Shipping Cartons",
+          "desc": "Custom shipping cartons for your parcels."
+        },
+        "boitesCadeaux": {
+          "name": "Custom Gift Boxes",
+          "desc": "Luxury custom gift boxes."
+        }
+      },
+      "services": {
+        "designTitle": "Have your design?",
+        "designDesc": "Send it, we print on your packaging.",
+        "entrepriseTitle": "Business projects",
+        "entrepriseDesc": "Product packaging, store bags in large quantities.",
+        "deliveryTitle": "Delivery in Morocco",
+        "deliveryDesc": "All cities in Morocco.",
+        "processTitle": "How to order",
+        "steps": {
+          "1": "Choose",
+          "1Desc": "Select your packaging.",
+          "2": "Contact",
+          "2Desc": "Via WhatsApp or form.",
+          "3": "Customize",
+          "3Desc": "Share your design.",
+          "4": "Receive",
+          "4Desc": "Fast delivery."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Packaging type, quantity, design, dimensions..."
+      }
+    },
+    "papeterie": {
+      "waMessage": "Hello,\nI would like to customize stationery.\nPlease contact me.",
+      "hero": {
+        "badge": "Stationery & Marketing",
+        "title": "Supports that",
+        "highlight": "communicate your brand.",
+        "description": "Business cards, flyers, calendars — print your stationery with your logo and information for professional communication."
+      },
+      "stats": {
+        "minOrder": "From 1 piece",
+        "minOrderLabel": "No minimum required",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Delivery time",
+        "premium": "Premium",
+        "premiumLabel": "Print quality"
+      },
+      "tabs": {
+        "all": "View All",
+        "cartes": "Cards",
+        "flyers": "Flyers",
+        "calendriers": "Calendars",
+        "tableaux": "Framed"
+      },
+      "products": {
+        "cartesVisite": {
+          "name": "Business Cards",
+          "desc": "Professional business cards with premium finish."
+        },
+        "cartesRemerciement": {
+          "name": "Thank You Cards",
+          "desc": "Custom thank you cards for your clients."
+        },
+        "flyers": {
+          "name": "Flyers",
+          "desc": "Advertising flyers to promote your brand."
+        },
+        "calendriers": {
+          "name": "Custom Calendars",
+          "desc": "Custom wall calendars with your visuals."
+        },
+        "tableaux": {
+          "name": "Custom Framed Art",
+          "desc": "Framed art for professional decoration."
+        }
+      },
+      "services": {
+        "designTitle": "Have your design?",
+        "designDesc": "Send it, we print your stationery.",
+        "entrepriseTitle": "Business projects",
+        "entrepriseDesc": "Cards, flyers, calendars in large quantities.",
+        "deliveryTitle": "Delivery in Morocco",
+        "deliveryDesc": "All cities in Morocco.",
+        "processTitle": "How to order",
+        "steps": {
+          "1": "Choose",
+          "1Desc": "Select your support.",
+          "2": "Contact",
+          "2Desc": "Via WhatsApp or form.",
+          "3": "Customize",
+          "3Desc": "Share your design.",
+          "4": "Receive",
+          "4Desc": "Fast delivery."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Support type, quantity, design..."
+      }
+    },
+    "signaletique": {
+      "waMessage": "Hello,\nI would like to customize signage.\nPlease contact me.",
+      "hero": {
+        "badge": "Signage & Advertising",
+        "title": "Signage that",
+        "highlight": "attracts all eyes.",
+        "description": "3D letters, PVC, Plexiglass, Stainless steel, stickers — personalize your signage for maximum visibility of your brand."
+      },
+      "stats": {
+        "minOrder": "From 1 piece",
+        "minOrderLabel": "No minimum required",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Delivery time",
+        "custom": "Custom",
+        "customLabel": "Custom dimensions"
+      },
+      "tabs": {
+        "all": "View All",
+        "lettres": "3D Letters",
+        "pvc": "PVC",
+        "plexiglass": "Plexiglass",
+        "inox": "Stainless",
+        "autocollants": "Stickers",
+        "vinyle": "Vinyl"
+      },
+      "products": {
+        "lettresRelief": {
+          "name": "3D Letters",
+          "desc": "3D relief letters for impressive and elegant signage."
+        },
+        "plexiglass": {
+          "name": "Custom Plexiglass",
+          "desc": "Transparent Plexiglass panels for a modern look."
+        }
+      },
+      "services": {
+        "designTitle": "Have your design?",
+        "designDesc": "Send it, we create your signage.",
+        "entrepriseTitle": "Business projects",
+        "entrepriseDesc": "Signs, indoor/outdoor signage, POP displays.",
+        "deliveryTitle": "Delivery in Morocco",
+        "deliveryDesc": "All cities in Morocco.",
+        "processTitle": "How to order",
+        "steps": {
+          "1": "Choose",
+          "1Desc": "Select your support.",
+          "2": "Contact",
+          "2Desc": "Via WhatsApp or form.",
+          "3": "Customize",
+          "3Desc": "Share your design.",
+          "4": "Receive",
+          "4Desc": "Fast delivery."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Signage type, dimensions, materials, design..."
+      }
+    },
+    "textile": {
+      "waMessage": "Hello,\nI would like to customize textiles.\nPlease contact me.",
+      "color": "Color",
+      "size": "Size",
+      "hero": {
+        "badge": "Custom Textile",
+        "title": "Your garment.",
+        "highlight": "Our print.",
+        "description": "T-shirts, hoodies, polos and accessories — customized with your logo or design. Premium quality, fast delivery."
+      },
+      "stats": {
+        "minOrder": "From 1 piece",
+        "minOrderLabel": "No minimum required",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Delivery time",
+        "custom": "Custom",
+        "customLabel": "Full customization"
+      },
+      "tabs": {
+        "all": "View All",
+        "tshirt": "T-Shirts",
+        "hoodie": "Hoodies",
+        "polo": "Polos",
+        "travail": "Workwear",
+        "accessoires": "Accessories"
+      },
+      "products": {
+        "tshirtSimple": {
+          "name": "Basic T-Shirt",
+          "desc": "100% cotton t-shirt, classic fit."
+        },
+        "tshirtOversize": {
+          "name": "Oversize T-Shirt",
+          "desc": "Trendy streetwear oversized fit."
+        },
+        "hoodieSimple": {
+          "name": "Basic Hoodie",
+          "desc": "320g/m² hooded sweatshirt, kangaroo pocket."
+        },
+        "hoodieOversize": {
+          "name": "Oversize Hoodie",
+          "desc": "Premium oversized fit for collections."
+        },
+        "polo": {
+          "name": "Custom Polo",
+          "desc": "Professional polo for corporate uniforms."
+        },
+        "giletSecurite": {
+          "name": "Safety Vest",
+          "desc": "Custom safety vest with logo."
+        },
+        "combinaisonTravail": {
+          "name": "Work Overall",
+          "desc": "Custom work overall."
+        },
+        "casqueSecurite": {
+          "name": "Safety Helmet",
+          "desc": "Custom safety helmet."
+        },
+        "casquette": {
+          "name": "Custom Cap",
+          "desc": "Adjustable cap with logo."
+        },
+        "chaussettes": {
+          "name": "Custom Socks",
+          "desc": "Socks for corporate gifts."
+        }
+      },
+      "colors": {
+        "rouge": "Red",
+        "bleu": "Blue",
+        "vert": "Green",
+        "jaune": "Yellow",
+        "noir": "Black",
+        "blanc": "White",
+        "gris": "Gray",
+        "marron": "Brown",
+        "orange": "Orange",
+        "rose": "Pink",
+        "violet": "Purple",
+        "bleuMarine": "Navy Blue"
+      },
+      "services": {
+        "designTitle": "Already have your garment?",
+        "designDesc": "Bring it, we print your logo on it.",
+        "entrepriseTitle": "Business projects",
+        "entrepriseDesc": "Uniforms, events, professional teams.",
+        "deliveryTitle": "Delivery in Morocco",
+        "deliveryDesc": "All cities in Morocco.",
+        "processTitle": "How to order",
+        "steps": {
+          "1": "Choose",
+          "1Desc": "Select your product.",
+          "2": "Contact",
+          "2Desc": "Via WhatsApp or form.",
+          "3": "Customize",
+          "3Desc": "Share your logo.",
+          "4": "Receive",
+          "4Desc": "Fast delivery."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Item type, quantity, design..."
+      }
+    },
+    "contact": {
+      "waMessage": "Hello,\nI would like more information.\nPlease contact me.",
+      "badge": "Get in Touch",
+      "title": "Let's talk about your project",
+      "description": "A question, a quote, a project to bring to life? Our team is here to help.",
+      "whatsappValue": "Chat with us",
+      "phoneLabel": "Phone",
+      "addressLabel": "Address",
+      "hours": "Mon - Sat : 9am - 7pm",
+      "ctaButton": "Chat on WhatsApp"
+    }
+  }
+}

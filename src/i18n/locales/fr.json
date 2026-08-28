@@ -1,0 +1,611 @@
+{
+  "navbar": {
+    "home": "Accueil",
+    "services": "Services",
+    "allServices": "Tous les services",
+    "contact": "Contact",
+    "order": "Commander"
+  },
+  "categories": {
+    "paper": "Papeterie & Supports Marketing",
+    "textile": "Textile Personnalisé",
+    "personalizedObjects": "Objets Personnalisés",
+    "stickersLabels": "Stickers & Étiquettes",
+    "signage": "Signalétique & Publicité",
+    "packaging": "Packaging & Sacs Personnalisés"
+  },
+  "common": {
+    "viewMore": "Voir plus",
+    "order": "Commander",
+    "reserve": "Réserver",
+    "comingSoon": "Bientôt disponible",
+    "reserveUnavailable": "Cette option de réservation n'est pas encore disponible. Veuillez commander directement sur WhatsApp.",
+    "devis": "Devis gratuit",
+    "orderNow": "Commander maintenant",
+    "bookNow": "Réserver maintenant",
+    "contactWhatsApp": "Contactez-nous sur WhatsApp",
+    "color": "Couleur",
+    "size": "Taille"
+  },
+  "hero": {
+    "badge": "Imprimerie professionnelle — Maroc",
+    "title": {
+      "part1": "Donnez vie à vos",
+      "highlight": "idées",
+      "part2": "avec une impression",
+      "part3": "parfaite."
+    },
+    "description": {
+      "part1": "Flyers, cartes de visite, brochures, packaging et grand format — réalisés avec précision et livrés rapidement.",
+      "part2": "Votre image mérite le meilleur."
+    },
+    "buttons": {
+      "orderNow": "Commander maintenant",
+      "bookOrder": "Réserver une commande"
+    },
+    "modal": {
+      "title": "Réserver une commande",
+      "subtitle": "Nous vous contactons sous 24h",
+      "firstName": "Prénom",
+      "firstNamePlaceholder": "Youssef",
+      "lastName": "Nom",
+      "lastNamePlaceholder": "Alami",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+212603294070",
+      "email": "Email",
+      "emailPlaceholder": "vous@email.com",
+      "service": "Service souhaité",
+      "servicePlaceholder": "Choisir un service…",
+      "services": {
+        "offset": "Impression Offset",
+        "digital": "Impression Numérique",
+        "largeFormat": "Grand Format",
+        "businessCards": "Cartes de Visite",
+        "brochures": "Brochures & Flyers",
+        "packaging": "Packaging",
+        "signage": "Signalétique"
+      },
+      "details": "Détails",
+      "detailsPlaceholder": "Quantité, format, délai souhaité…",
+      "submit": "Envoyer ma réservation",
+      "success": "Réservation envoyée !"
+    }
+  },
+  "servicesSection": {
+    "badge": "Nos services",
+    "title": "Des services",
+    "titleHighlight": "sur mesure",
+    "description": "De la papeterie au packaging, en passant par le textile et la signalétique — nous répondons à tous vos besoins d'impression avec qualité et réactivité."
+  },
+  "whyChooseUs": {
+    "badge": "Pourquoi nous choisir",
+    "title": {
+      "part1": "Une qualité qui fait",
+      "part2": "la différence"
+    },
+    "description": "Nous mettons notre expertise au service de vos projets pour vous garantir un résultat professionnel.",
+    "features": {
+      "fastDelivery": {
+        "title": "Livraison rapide",
+        "description": "Nous respectons vos délais avec une production rapide et une livraison efficace."
+      },
+      "printQuality": {
+        "title": "Qualité d'impression",
+        "description": "Des couleurs fidèles, des finitions soignées et un rendu professionnel."
+      },
+      "competitivePrices": {
+        "title": "Prix compétitifs",
+        "description": "Des tarifs adaptés à tous les budgets sans compromis sur la qualité."
+      },
+      "personalizedSupport": {
+        "title": "Accompagnement personnalisé",
+        "description": "Nous vous conseillons à chaque étape pour garantir un résultat optimal."
+      }
+    }
+  },
+  "howToOrder": {
+    "badge": "Comment commander ?",
+    "title": {
+      "part1": "Deux façons simples de",
+      "part2": "commander"
+    },
+    "description": "Choisissez la méthode qui vous convient le mieux.",
+    "method1": {
+      "badge": "Méthode 01",
+      "title": "Commander sur WhatsApp",
+      "description": "Envoyez-nous directement votre demande, vos fichiers et les détails de votre projet.",
+      "features": [
+        "Réponse rapide",
+        "Envoi des fichiers",
+        "Discussion directe"
+      ],
+      "button": "Commander maintenant"
+    },
+    "method2": {
+      "badge": "Méthode 02",
+      "title": "Réserver une commande",
+      "description": "Remplissez le formulaire et notre équipe vous contactera pour confirmer votre projet.",
+      "features": [
+        "Décrivez votre projet",
+        "Laissez vos coordonnées",
+        "Attendez notre appel"
+      ],
+      "button": "Réserver maintenant"
+    }
+  },
+  "testimonials": {
+    "badge": "Avis clients",
+    "title": {
+      "part1": "Ils nous font",
+      "part2": "confiance"
+    },
+    "description": "Découvrez ce que nos clients pensent de nos services d'impression et de personnalisation.",
+    "reviews": {
+      "review1": "Service rapide et impression de très bonne qualité. Les flyers ont dépassé mes attentes.",
+      "review2": "Les cartes de visite sont magnifiques. Équipe professionnelle et à l'écoute.",
+      "review3": "Excellent rapport qualité-prix. Livraison dans les délais et résultat parfait."
+    }
+  },
+  "footer": {
+    "tagline": "Impression & Personnalisation",
+    "description": "Spécialiste de l'impression professionnelle au Maroc. Flyers, cartes de visite, grand format, packaging, textile personnalisé, mugs et objets publicitaires — livrés avec qualité et rapidité.",
+    "whatsappButton": "Commander sur WhatsApp",
+    "navigation": "Navigation",
+    "links": {
+      "home": "Accueil",
+      "services": "Services",
+      "contact": "Contact"
+    },
+    "services": "Services",
+    "contact": "Contact",
+    "address": "Tanger, Maroc",
+    "hours": "Lun - Sam : 9h - 19h",
+    "followUs": "Suivez-nous",
+    "rights": "Tous droits réservés.",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité"
+  },
+  "pages": {
+    "stickers": {
+      "waMessage": "Bonjour,\nJe souhaite personnaliser des stickers et étiquettes.\nMerci de me contacter.",
+      "hero": {
+        "badge": "Stickers & Étiquettes",
+        "title": "Des stickers qui",
+        "highlight": "identifient vos produits.",
+        "description": "Stickers personnalisés, étiquettes produits, cosmétiques, alimentaires — imprimez vos informations et votre marque avec précision."
+      },
+      "stats": {
+        "minOrder": "Dès 1 pièce",
+        "minOrderLabel": "Aucun minimum requis",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Délai de livraison",
+        "custom": "Personnalisé",
+        "customLabel": "Design sur mesure"
+      },
+      "tabs": {
+        "all": "Tout voir",
+        "stickers": "Stickers",
+        "etiquettes": "Étiquettes",
+        "tags": "Tags"
+      },
+      "products": {
+        "stickersPersonnalises": {
+          "name": "Stickers Personnalisés",
+          "desc": "Stickers vinyle personnalisés avec votre logo, texte ou design."
+        },
+        "etiquettesProduits": {
+          "name": "Étiquettes Produits",
+          "desc": "Étiquettes produits en papier pour vos emballages."
+        },
+        "clothingTag": {
+          "name": "Clothing Tag",
+          "desc": "Étiquettes tissu pour vêtements et accessoires textiles."
+        },
+        "etiquettesTissees": {
+          "name": "Étiquettes Tissées",
+          "desc": "Étiquettes tissées de haute qualité pour vos créations."
+        }
+      },
+      "services": {
+        "designTitle": "Vous avez votre design ?",
+        "designDesc": "Envoyez-le, on imprime vos stickers et étiquettes.",
+        "entrepriseTitle": "Projets entreprise",
+        "entrepriseDesc": "Étiquettes produits, stickers en grande quantité.",
+        "deliveryTitle": "Livraison au Maroc",
+        "deliveryDesc": "Toutes les villes du Maroc.",
+        "processTitle": "Comment commander",
+        "steps": {
+          "1": "Choisissez",
+          "1Desc": "Sélectionnez votre support.",
+          "2": "Contactez",
+          "2Desc": "Via WhatsApp ou formulaire.",
+          "3": "Personnalisez",
+          "3Desc": "Partagez votre design.",
+          "4": "Recevez",
+          "4Desc": "Livraison rapide."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Type de sticker/étiquette, quantité, design..."
+      }
+    },
+    "objets": {
+      "waMessage": "Bonjour,\nJe souhaite personnaliser des objets publicitaires.\nMerci de me contacter.",
+      "hero": {
+        "badge": "Objets Publicitaires",
+        "title": "Des objets qui",
+        "highlight": "parlent de vous.",
+        "description": "Mugs, tapis de souris, bouteilles — personnalisez vos objets avec votre logo, votre design ou votre message. Parfaits pour offrir ou promouvoir."
+      },
+      "stats": {
+        "minOrder": "Dès 1 pièce",
+        "minOrderLabel": "Aucun minimum requis",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Délai de livraison",
+        "ideal": "Idéal cadeau",
+        "idealLabel": "Pour vos clients"
+      },
+      "tabs": {
+        "all": "Tout voir",
+        "mugs": "Mugs",
+        "tapis": "Tapis souris",
+        "bouteilles": "Bouteilles"
+      },
+      "products": {
+        "mugClassique": {
+          "name": "Mug Classique",
+          "desc": "Mug en céramique personnalisé avec votre logo ou design."
+        },
+        "mugMagique": {
+          "name": "Mug Magique",
+          "desc": "Mug qui change de couleur avec la chaleur. Effet garanti !"
+        },
+        "tapisSouris": {
+          "name": "Tapis de Souris",
+          "desc": "Tapis de souris personnalisé pour votre bureau."
+        },
+        "bouteilleEau": {
+          "name": "Bouteille d'Eau",
+          "desc": "Bouteille isotherme personnalisée pour vos déplacements."
+        }
+      },
+      "services": {
+        "designTitle": "Vous avez votre design ?",
+        "designDesc": "Envoyez-le, on imprime sur vos objets publicitaires.",
+        "entrepriseTitle": "Projets entreprise",
+        "entrepriseDesc": "Goodies, cadeaux d'affaires en grande quantité.",
+        "deliveryTitle": "Livraison au Maroc",
+        "deliveryDesc": "Toutes les villes du Maroc.",
+        "processTitle": "Comment commander",
+        "steps": {
+          "1": "Choisissez",
+          "1Desc": "Sélectionnez votre objet.",
+          "2": "Contactez",
+          "2Desc": "Via WhatsApp ou formulaire.",
+          "3": "Personnalisez",
+          "3Desc": "Partagez votre design.",
+          "4": "Recevez",
+          "4Desc": "Livraison rapide."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Type d'objet, quantité, design..."
+      }
+    },
+    "packaging": {
+      "waMessage": "Bonjour,\nJe souhaite personnaliser du packaging et emballage.\nMerci de me contacter.",
+      "hero": {
+        "badge": "Packaging & Emballage",
+        "title": "Un packaging qui",
+        "highlight": "valorise vos produits.",
+        "description": "Sachets, sacs papier, sacs plastiques, carton, boîtes — personnalisez vos emballages pour une identité de marque forte et durable."
+      },
+      "stats": {
+        "minOrder": "Dès 1 pièce",
+        "minOrderLabel": "Aucun minimum requis",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Délai de livraison",
+        "custom": "Sur mesure",
+        "customLabel": "Design personnalisé"
+      },
+      "tabs": {
+        "all": "Tout voir",
+        "sachets": "Sachets",
+        "sacs": "Sacs",
+        "carton": "Carton",
+        "boites": "Boîtes",
+        "alimentaire": "Alimentaire"
+      },
+      "products": {
+        "sachetsPersonnalises": {
+          "name": "Sachets Personnalisés",
+          "desc": "Sachets kraft personnalisés avec votre logo ou design."
+        },
+        "sacsPapier": {
+          "name": "Sacs Papier Personnalisés",
+          "desc": "Sacs papier premium pour une présentation élégante."
+        },
+        "sacsPlastiques": {
+          "name": "Sacs Plastiques Personnalisés",
+          "desc": "Sacs plastiques résistants personnalisés."
+        },
+        "sacsFemme": {
+          "name": "Sacs Femme Personnalisés",
+          "desc": "Sacs tendance personnalisés pour vos clientes."
+        },
+        "cartonEmballeur": {
+          "name": "Carton d'Emballeur",
+          "desc": "Cartons d'emballeur personnalisés pour vos envois."
+        },
+        "boitesCadeaux": {
+          "name": "Boîtes Cadeaux Personnalisées",
+          "desc": "Boîtes cadeaux luxueuses personnalisées."
+        }
+      },
+      "services": {
+        "designTitle": "Vous avez votre design ?",
+        "designDesc": "Envoyez-le, on imprime sur votre packaging.",
+        "entrepriseTitle": "Projets entreprise",
+        "entrepriseDesc": "Packaging produits, sacs enseigne en grande quantité.",
+        "deliveryTitle": "Livraison au Maroc",
+        "deliveryDesc": "Toutes les villes du Maroc.",
+        "processTitle": "Comment commander",
+        "steps": {
+          "1": "Choisissez",
+          "1Desc": "Sélectionnez votre emballage.",
+          "2": "Contactez",
+          "2Desc": "Via WhatsApp ou formulaire.",
+          "3": "Personnalisez",
+          "3Desc": "Partagez votre design.",
+          "4": "Recevez",
+          "4Desc": "Livraison rapide."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Type d'emballage, quantité, design, dimensions..."
+      }
+    },
+    "papeterie": {
+      "waMessage": "Bonjour,\nJe souhaite personnaliser des supports papeterie.\nMerci de me contacter.",
+      "hero": {
+        "badge": "Papeterie & Marketing",
+        "title": "Des supports qui",
+        "highlight": "communiquent votre marque.",
+        "description": "Cartes de visite, flyers, calendriers — imprimez vos supports papeterie avec votre logo et vos informations pour une communication professionnelle."
+      },
+      "stats": {
+        "minOrder": "Dès 1 pièce",
+        "minOrderLabel": "Aucun minimum requis",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Délai de livraison",
+        "premium": "Premium",
+        "premiumLabel": "Qualité d'impression"
+      },
+      "tabs": {
+        "all": "Tout voir",
+        "cartes": "Cartes",
+        "flyers": "Flyers",
+        "calendriers": "Calendriers",
+        "tableaux": "Tableaux"
+      },
+      "products": {
+        "cartesVisite": {
+          "name": "Cartes de Visite",
+          "desc": "Cartes de visite professionnelles avec finition premium."
+        },
+        "cartesRemerciement": {
+          "name": "Cartes de Remerciement",
+          "desc": "Cartes de remerciement personnalisées pour vos clients."
+        },
+        "flyers": {
+          "name": "Flyers Publicitaires",
+          "desc": "Flyers publicitaires pour promouvoir votre marque."
+        },
+        "calendriers": {
+          "name": "Calendriers Personnalisés",
+          "desc": "Calendriers muraux personnalisés avec vos visuels."
+        },
+        "tableaux": {
+          "name": "Tableaux Personnalisés",
+          "desc": "Tableaux encadrés pour une décoration professionnelle."
+        }
+      },
+      "services": {
+        "designTitle": "Vous avez votre design ?",
+        "designDesc": "Envoyez-le, on imprime vos supports papeterie.",
+        "entrepriseTitle": "Projets entreprise",
+        "entrepriseDesc": "Cartes, flyers, calendriers en grande quantité.",
+        "deliveryTitle": "Livraison au Maroc",
+        "deliveryDesc": "Toutes les villes du Maroc.",
+        "processTitle": "Comment commander",
+        "steps": {
+          "1": "Choisissez",
+          "1Desc": "Sélectionnez votre support.",
+          "2": "Contactez",
+          "2Desc": "Via WhatsApp ou formulaire.",
+          "3": "Personnalisez",
+          "3Desc": "Partagez votre design.",
+          "4": "Recevez",
+          "4Desc": "Livraison rapide."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Type de support, quantité, design..."
+      }
+    },
+    "signaletique": {
+      "waMessage": "Bonjour,\nJe souhaite personnaliser de la signalétique et publicité.\nMerci de me contacter.",
+      "hero": {
+        "badge": "Signalétique & Publicité",
+        "title": "Une signalétique qui",
+        "highlight": "attire tous les regards.",
+        "description": "Lettres en relief, PVC, Plexiglass, Inox, autocollants — personnalisez votre signalétique pour une visibilité maximale de votre marque."
+      },
+      "stats": {
+        "minOrder": "Dès 1 pièce",
+        "minOrderLabel": "Aucun minimum requis",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Délai de livraison",
+        "custom": "Sur mesure",
+        "customLabel": "Dimensions personnalisées"
+      },
+      "tabs": {
+        "all": "Tout voir",
+        "lettres": "Lettres relief",
+        "pvc": "PVC",
+        "plexiglass": "Plexiglass",
+        "inox": "Inox",
+        "autocollants": "Autocollants",
+        "vinyle": "Vinyle"
+      },
+      "products": {
+        "lettresRelief": {
+          "name": "Lettres en Relief",
+          "desc": "Lettres en relief 3D pour une signalétique imposante et élégante."
+        },
+        "plexiglass": {
+          "name": "Plexiglass Personnalisé",
+          "desc": "Panneaux Plexiglass transparents pour un rendu moderne."
+        }
+      },
+      "services": {
+        "designTitle": "Vous avez votre design ?",
+        "designDesc": "Envoyez-le, on réalise votre signalétique.",
+        "entrepriseTitle": "Projets entreprise",
+        "entrepriseDesc": "Enseignes, signalétique intérieure/extérieure, PLV.",
+        "deliveryTitle": "Livraison au Maroc",
+        "deliveryDesc": "Toutes les villes du Maroc.",
+        "processTitle": "Comment commander",
+        "steps": {
+          "1": "Choisissez",
+          "1Desc": "Sélectionnez votre support.",
+          "2": "Contactez",
+          "2Desc": "Via WhatsApp ou formulaire.",
+          "3": "Personnalisez",
+          "3Desc": "Partagez votre design.",
+          "4": "Recevez",
+          "4Desc": "Livraison rapide."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Type de signalétique, dimensions, matériaux, design..."
+      }
+    },
+    "textile": {
+      "waMessage": "Bonjour,\nJe souhaite personnaliser du textile.\nMerci de me contacter.",
+      "color": "Couleur",
+      "size": "Taille",
+      "hero": {
+        "badge": "Textile Personnalisé",
+        "title": "Votre vêtement.",
+        "highlight": "Notre impression.",
+        "description": "T-shirts, hoodies, polos et accessoires — personnalisés avec votre logo ou design. Qualité premium, délais rapides."
+      },
+      "stats": {
+        "minOrder": "Dès 1 pièce",
+        "minOrderLabel": "Aucun minimum requis",
+        "delivery": "24 – 72h",
+        "deliveryLabel": "Délai de livraison",
+        "custom": "Sur mesure",
+        "customLabel": "Personnalisation totale"
+      },
+      "tabs": {
+        "all": "Tout voir",
+        "tshirt": "T-Shirts",
+        "hoodie": "Hoodies",
+        "polo": "Polos",
+        "travail": "Vêtements Pro",
+        "accessoires": "Accessoires"
+      },
+      "products": {
+        "tshirtSimple": {
+          "name": "T-Shirt Simple",
+          "desc": "T-shirt 100% coton, coupe classique."
+        },
+        "tshirtOversize": {
+          "name": "T-Shirt Oversize",
+          "desc": "Coupe ample streetwear tendance."
+        },
+        "hoodieSimple": {
+          "name": "Hoodie Simple",
+          "desc": "Sweat à capuche 320g/m², poche kangourou."
+        },
+        "hoodieOversize": {
+          "name": "Hoodie Oversize",
+          "desc": "Coupe ample premium pour collections."
+        },
+        "polo": {
+          "name": "Polo Personnalisé",
+          "desc": "Polo professionnel pour uniformes d'entreprise."
+        },
+        "giletSecurite": {
+          "name": "Gilet de Sécurité",
+          "desc": "Gilet de sécurité personnalisé avec logo."
+        },
+        "combinaisonTravail": {
+          "name": "Combinaison de Travail",
+          "desc": "Combinaison de travail personnalisée."
+        },
+        "casqueSecurite": {
+          "name": "Casque de Sécurité",
+          "desc": "Casque de sécurité personnalisé."
+        },
+        "casquette": {
+          "name": "Casquette Personnalisée",
+          "desc": "Casquette ajustable avec logo."
+        },
+        "chaussettes": {
+          "name": "Chaussettes Personnalisées",
+          "desc": "Chaussettes pour cadeaux d'entreprise."
+        }
+      },
+      "colors": {
+        "rouge": "Rouge",
+        "bleu": "Bleu",
+        "vert": "Vert",
+        "jaune": "Jaune",
+        "noir": "Noir",
+        "blanc": "Blanc",
+        "gris": "Gris",
+        "marron": "Marron",
+        "orange": "Orange",
+        "rose": "Rose",
+        "violet": "Violet",
+        "bleuMarine": "Bleu Marine"
+      },
+      "services": {
+        "designTitle": "Vous avez déjà votre vêtement ?",
+        "designDesc": "Apportez-le, on imprime votre logo dessus.",
+        "entrepriseTitle": "Projets entreprise",
+        "entrepriseDesc": "Uniformes, événements, équipes professionnelles.",
+        "deliveryTitle": "Livraison au Maroc",
+        "deliveryDesc": "Toutes les villes du Maroc.",
+        "processTitle": "Comment commander",
+        "steps": {
+          "1": "Choisissez",
+          "1Desc": "Sélectionnez votre produit.",
+          "2": "Contactez",
+          "2Desc": "Via WhatsApp ou formulaire.",
+          "3": "Personnalisez",
+          "3Desc": "Partagez votre logo.",
+          "4": "Recevez",
+          "4Desc": "Livraison rapide."
+        }
+      },
+      "modal": {
+        "detailsPlaceholder": "Type d'objet, quantité, design..."
+      }
+    },
+    "contact": {
+      "waMessage": "Bonjour,\nJ'aimerais avoir plus d'informations.\nMerci de me contacter.",
+      "badge": "Contactez-nous",
+      "title": "Parlons de votre projet",
+      "description": "Une question, un devis, un projet à réaliser ? Notre équipe est à votre écoute.",
+      "whatsappValue": "Discutez avec nous",
+      "phoneLabel": "Téléphone",
+      "addressLabel": "Adresse",
+      "hours": "Lun - Sam : 9h - 19h",
+      "ctaButton": "Discuter sur WhatsApp"
+    }
+  }
+}

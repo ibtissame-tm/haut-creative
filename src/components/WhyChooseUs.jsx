@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import {
   Zap,
   Palette,
@@ -10,36 +11,26 @@ import {
 const FEATURES = [
   {
     icon: Zap,
-    title: "Livraison rapide",
-    description:
-      "Nous respectons vos délais avec une production rapide et une livraison efficace.",
+    key: "fastDelivery",
   },
-
   {
     icon: Palette,
-    title: "Qualité d'impression",
-    description:
-      "Des couleurs fidèles, des finitions soignées et un rendu professionnel.",
+    key: "printQuality",
   },
-
   {
     icon: BadgeDollarSign,
-    title: "Prix compétitifs",
-    description:
-      "Des tarifs adaptés à tous les budgets sans compromis sur la qualité.",
+    key: "competitivePrices",
   },
-
   {
     icon: Handshake,
-    title: "Accompagnement personnalisé",
-    description:
-      "Nous vous conseillons à chaque étape pour garantir un résultat optimal.",
+    key: "personalizedSupport",
   },
 ];
 
 // ─── Card ────────────────────────────────────────────────────────────────
 
 function FeatureCard({ feature }) {
+  const { t } = useTranslation();
   const Icon = feature.icon;
 
   return (
@@ -49,7 +40,8 @@ function FeatureCard({ feature }) {
         relative
         bg-white
         rounded-2xl
-        p-6
+        p-5
+        sm:p-6
         border
         border-gray-100
         hover:border-red-200
@@ -84,34 +76,40 @@ function FeatureCard({ feature }) {
       {/* Icon */}
       <div
         className="
-          w-14
-          h-14
+          w-12
+          h-12
+          sm:w-14
+          sm:h-14
           rounded-xl
           bg-red-100
           text-red-600
           flex
           items-center
           justify-center
-          mb-5
+          mb-4
+          sm:mb-5
           group-hover:bg-red-600
           group-hover:text-white
           transition-all
           duration-300
         "
       >
-        <Icon size={28} />
+        <Icon size={26} className="sm:hidden" />
+        <Icon size={28} className="hidden sm:block" />
       </div>
 
       {/* Title */}
       <h3
         className="
-          text-xl
+          text-lg
+          sm:text-xl
           font-black
           text-black
-          mb-3
+          mb-2.5
+          sm:mb-3
         "
       >
-        {feature.title}
+        {t(`whyChooseUs.features.${feature.key}.title`)}
       </h3>
 
       {/* Description */}
@@ -122,7 +120,7 @@ function FeatureCard({ feature }) {
           text-sm
         "
       >
-        {feature.description}
+        {t(`whyChooseUs.features.${feature.key}.description`)}
       </p>
     </div>
   );
@@ -131,11 +129,15 @@ function FeatureCard({ feature }) {
 // ─── Section ─────────────────────────────────────────────────────────────
 
 export default function WhyChooseUs() {
+  const { t } = useTranslation();
+
   return (
     <section
       className="
         relative
-        py-24
+        py-14
+        sm:py-20
+        lg:py-24
         bg-white
         overflow-hidden
       "
@@ -170,7 +172,8 @@ export default function WhyChooseUs() {
             text-center
             max-w-2xl
             mx-auto
-            mb-14
+            mb-10
+            sm:mb-14
           "
         >
           <div
@@ -193,34 +196,36 @@ export default function WhyChooseUs() {
             "
           >
             <span className="w-2 h-2 rounded-full bg-red-600 animate-pulse"></span>
-            Pourquoi nous choisir
+            {t("whyChooseUs.badge")}
           </div>
 
           <h2
             className="
-              text-4xl
-              sm:text-5xl
+              text-3xl
+              sm:text-4xl
+              lg:text-5xl
               font-black
               text-black
               leading-tight
             "
           >
-            Une qualité qui fait
+            {t("whyChooseUs.title.part1")}
             <span className="text-red-600">
-              {" "}la différence
+              {" "}{t("whyChooseUs.title.part2")}
             </span>
           </h2>
 
           <p
             className="
-              mt-5
+              mt-4
+              sm:mt-5
               text-gray-600
-              text-lg
+              text-base
+              sm:text-lg
               leading-relaxed
             "
           >
-            Nous mettons notre expertise au service de vos projets
-            pour vous garantir un résultat professionnel.
+            {t("whyChooseUs.description")}
           </p>
         </div>
 
@@ -228,9 +233,10 @@ export default function WhyChooseUs() {
         <div
           className="
             grid
-            md:grid-cols-2
+            sm:grid-cols-2
             lg:grid-cols-4
-            gap-6
+            gap-5
+            sm:gap-6
           "
         >
           {FEATURES.map((feature, index) => (

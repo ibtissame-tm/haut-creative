@@ -1,34 +1,38 @@
+import { useTranslation } from "react-i18next";
 import { Star } from "lucide-react";
 
 const TESTIMONIALS = [
   {
+    key: "ahmed",
     name: "Ahmed B.",
     company: "Restaurant",
-    review:
-      "Service rapide et impression de très bonne qualité. Les flyers ont dépassé mes attentes.",
+    reviewKey: "review1",
   },
   {
+    key: "sara",
     name: "Sara K.",
     company: "Boutique de vêtements",
-    review:
-      "Les cartes de visite sont magnifiques. Équipe professionnelle et à l'écoute.",
+    reviewKey: "review2",
   },
   {
+    key: "youssef",
     name: "Youssef M.",
     company: "Entreprise",
-    review:
-      "Excellent rapport qualité-prix. Livraison dans les délais et résultat parfait.",
+    reviewKey: "review3",
   },
 ];
 
 function TestimonialCard({ testimonial }) {
+  const { t } = useTranslation();
+  
   return (
     <div
       className="
         group
         bg-white
         rounded-3xl
-        p-8
+        p-6
+        sm:p-8
         border
         border-gray-100
         hover:border-red-200
@@ -42,7 +46,7 @@ function TestimonialCard({ testimonial }) {
     >
       {/* Stars */}
 
-      <div className="flex gap-1 mb-5">
+      <div className="flex gap-1 mb-4 sm:mb-5">
         {[...Array(5)].map((_, index) => (
           <Star
             key={index}
@@ -54,8 +58,8 @@ function TestimonialCard({ testimonial }) {
 
       {/* Review */}
 
-      <p className="text-gray-600 leading-relaxed mb-6 italic">
-        "{testimonial.review}"
+      <p className="text-gray-600 leading-relaxed mb-6 italic text-sm sm:text-base">
+        "{t(`testimonials.reviews.${testimonial.reviewKey}`)}"
       </p>
 
       {/* Client */}
@@ -74,6 +78,7 @@ function TestimonialCard({ testimonial }) {
             font-bold
             shadow-lg
             shadow-red-600/20
+            shrink-0
           "
         >
           {testimonial.name.charAt(0)}
@@ -94,10 +99,14 @@ function TestimonialCard({ testimonial }) {
 }
 
 export default function AvisClients() {
+  const { t } = useTranslation();
+
   return (
     <section
       className="
-        py-24
+        py-14
+        sm:py-20
+        lg:py-24
         bg-gray-50
         relative
         overflow-hidden
@@ -122,7 +131,7 @@ export default function AvisClients() {
       <div className="relative z-10 max-w-6xl mx-auto px-6">
         {/* Header */}
 
-        <div className="text-center max-w-2xl mx-auto mb-14">
+        <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
           <div
             className="
               inline-flex
@@ -143,92 +152,48 @@ export default function AvisClients() {
             "
           >
             <span className="w-2 h-2 rounded-full bg-red-600 animate-pulse"></span>
-            Avis clients
+            {t("testimonials.badge")}
           </div>
 
           <h2
             className="
-              text-4xl
-              sm:text-5xl
+              text-3xl
+              sm:text-4xl
+              lg:text-5xl
               font-black
               text-black
               leading-tight
             "
           >
-            Ils nous font
+            {t("testimonials.title.part1")}
             <span className="text-red-600">
-              {" "}confiance
+              {" "}{t("testimonials.title.part2")}
             </span>
           </h2>
 
           <p
             className="
-              mt-5
+              mt-4
+              sm:mt-5
               text-gray-600
-              text-lg
+              text-base
+              sm:text-lg
               leading-relaxed
             "
           >
-            Découvrez ce que nos clients pensent de nos
-            services d'impression et de personnalisation.
+            {t("testimonials.description")}
           </p>
         </div>
 
         {/* Cards */}
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {TESTIMONIALS.map((testimonial, index) => (
             <TestimonialCard
               key={index}
               testimonial={testimonial}
             />
           ))}
-        </div>
-
-        {/* Stats */}
-
-        <div
-          className="
-            mt-14
-            bg-white
-            rounded-3xl
-            p-8
-            shadow-lg
-            border
-            border-gray-100
-          "
-        >
-          <div className="grid md:grid-cols-3 gap-8 text-center">
-            <div>
-              <h3 className="text-4xl font-black text-red-600">
-                500+
-              </h3>
-
-              <p className="text-gray-600 mt-2">
-                Clients satisfaits
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-4xl font-black text-red-600">
-                1000+
-              </h3>
-
-              <p className="text-gray-600 mt-2">
-                Projets réalisés
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-4xl font-black text-red-600">
-                5★
-              </h3>
-
-              <p className="text-gray-600 mt-2">
-                Satisfaction client
-              </p>
-            </div>
-          </div>
         </div>
       </div>
     </section>

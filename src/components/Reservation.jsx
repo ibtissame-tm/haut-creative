@@ -73,7 +73,7 @@ export default function ReservationModal({ onClose }) {
             <input
               required
               type="tel"
-              placeholder="+212 6XX XXX XXX"
+              placeholder="+212603294070"
               className="w-full px-4 py-3 rounded-xl border border-gray-200"
             />
           </div>
